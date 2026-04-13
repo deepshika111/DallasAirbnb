@@ -1,0 +1,5 @@
+dataset,value_column,region_name,region_type,state_name,region_id,size_rank,url,label
+zori,zori,"Dallas, TX",msa,TX,394514,4,https://files.zillowstatic.com/research/public_csvs/zori/Metro_zori_uc_sfrcondomfr_sm_month.csv,Zillow Observed Rent Index
+zhvi,zhvi,"Dallas, TX",msa,TX,394514,4,https://files.zillowstatic.com/research/public_csvs/zhvi/Metro_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,Zillow Home Value Index
+sales_count_now,sales_count_now,"Dallas, TX",msa,TX,394514,4,https://files.zillowstatic.com/research/public_csvs/sales_count_now/Metro_sales_count_now_uc_sfrcondo_month.csv,Sales Count Nowcast
+inventory,inventory,"Dallas, TX",msa,TX,394514,4,https://files.zillowstatic.com/research/public_csvs/invt_fs/Metro_invt_fs_uc_sfrcondo_sm_month.csv,For-Sale Inventory

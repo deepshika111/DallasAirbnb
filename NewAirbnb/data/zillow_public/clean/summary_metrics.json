@@ -1,0 +1,13 @@
+{
+  "source": "Zillow Research public housing data",
+  "update_cadence": "Monthly (published on the 16th, per Zillow Research)",
+  "metro": "Dallas, TX",
+  "latest_month": "2026-02-28",
+  "zori": 1630.373,
+  "zhvi": 362141.886,
+  "inventory": 30122.0,
+  "sales_count_now": 4872.0,
+  "annual_rent_to_value_pct": 5.402,
+  "zori_yoy_pct": 0.154,
+  "zhvi_yoy_pct": -3.81
+}
